@@ -3,7 +3,7 @@
 * [Binh and Korn: Multi Objective Benchmark Problem](https://nbviewer.org/github/gwenchee/rollo/blob/docs/examples/binh_and_korn/binh_and_korn_example.ipynb)
 
 # Basic Examples 
-* Jezebel 
+* Pu-239 Critical Bare Sphere  
 
 # Reactor Examples 
 * AHTR Plank 
